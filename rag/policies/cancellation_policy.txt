@@ -1,0 +1,43 @@
+CANCELLATION POLICY
+===================
+
+ResolveX Ride-Hailing Platform - Cancellation Policy
+Last Updated: January 2026
+
+## PASSENGER CANCELLATION
+
+1. FREE CANCELLATION
+   - Within 3 minutes of booking: No charge.
+   - Before driver accepts: No charge.
+
+2. CANCELLATION FEE
+   - After 3 minutes of booking: Rs. 30-50.
+   - After driver waited 5+ minutes at pickup: Rs. 50-75.
+
+3. CANCELLATION FEE WAIVED FOR PASSENGER IF
+   - Driver is more than 10 minutes late.
+   - Driver's location not moving toward pickup.
+   - Driver requests cash payment against policy.
+   - Driver asks passenger to cancel on their behalf.
+   - Driver cancelled the ride.
+   - Technical error caused cancellation.
+
+## DRIVER CANCELLATION
+
+1. VALID DRIVER CANCELLATION REASONS
+   - Passenger no-show after 5+ minutes waiting.
+   - Passenger unreachable after 3 attempts.
+   - Safety concern at pickup location.
+   - Vehicle breakdown or emergency.
+
+2. INVALID DRIVER CANCELLATION REASONS
+   - Low fare or short distance: Policy violation.
+   - Inconvenient route: Policy violation.
+   - Discrimination based on passenger identity: Serious violation.
+   - Mid-trip cancellation without emergency: Immediate escalation.
+
+## PASSENGER ENTITLEMENTS AFTER DRIVER CANCELLATION
+   - No cancellation fee charged to passenger.
+   - Priority reassignment to higher-rated driver.
+   - Ride credit after 3 consecutive driver cancellations.
+   - Full refund if charged incorrectly.

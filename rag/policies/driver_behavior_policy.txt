@@ -1,0 +1,53 @@
+DRIVER BEHAVIOR POLICY
+======================
+
+ResolveX Ride-Hailing Platform - Driver Behavior Policy
+Last Updated: January 2026
+
+## EXPECTED DRIVER CONDUCT
+   - Greet passengers politely and professionally.
+   - Maintain clean vehicle and presentable appearance.
+   - Follow all traffic rules and speed limits.
+   - Follow app-suggested route unless passenger requests change.
+   - Never use offensive, abusive, or threatening language.
+   - Never discriminate against passengers.
+   - Never use mobile phone while driving.
+   - Never smoke or consume tobacco during ride.
+   - Respect passenger privacy and personal space.
+
+## FARE AND ROUTE CONDUCT
+   - Always follow app-suggested route.
+   - Never take longer route to inflate fare.
+   - Never demand cash against platform policy.
+   - Never charge beyond metered fare without valid reason.
+   - Always use platform meter — never negotiate fare outside app.
+
+## VIOLATIONS — SEVERITY GUIDE
+
+URGENT (Immediate escalation):
+   - Physical assault or threatening behavior.
+   - Sexual harassment or inappropriate touching.
+   - Driving under influence of alcohol or drugs.
+   - Refusing to end ride when passenger requests.
+   - Sharing passenger personal data with third parties.
+
+HIGH SEVERITY:
+   - Verbal abuse or offensive language.
+   - Deliberate route deviation to overcharge.
+   - Demanding cash or refusing digital payment.
+   - Discriminating against passengers.
+   - Reckless or aggressive driving.
+   - Asking passenger to cancel on their behalf.
+
+MEDIUM SEVERITY:
+   - Being rude or unresponsive.
+   - Unauthorized stops during trip.
+   - Playing loud music without consent.
+   - Excessive personal questions.
+
+## PASSENGER RIGHTS
+   - Request driver follow app route at any time.
+   - Ask driver to adjust music, AC, or windows.
+   - End ride at any point for safety reasons.
+   - Report driver behavior without fear of retaliation.
+   - Receive full refund in case of driver misconduct.

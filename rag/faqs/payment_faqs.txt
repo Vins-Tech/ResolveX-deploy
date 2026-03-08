@@ -1,0 +1,63 @@
+PAYMENT FAQs
+============
+
+ResolveX Ride-Hailing Platform - Payment FAQs
+Last Updated: January 2026
+
+Q: Why was I charged more than the quoted fare?
+A: The quoted fare is an estimate. Final fare may vary due to:
+   - Route change during trip
+   - Waiting time charges
+   - Toll or state taxes
+   - Surge pricing applied during high demand
+   If none of these apply and fare is 10%+ higher than quoted, report as overcharging.
+
+Q: I was charged twice for the same ride. What do I do?
+A: This is a technical error and you are eligible for full refund of duplicate charge.
+   Report immediately via support with payment screenshots as proof.
+   Refund processed within 5-7 business days.
+
+Q: My payment failed but money was deducted. What happens?
+A: If payment failed but amount was deducted:
+   - Amount will be auto-reversed within 5-7 business days.
+   - If not reversed, contact support with bank transaction ID.
+   - You will not be charged again for the same ride.
+
+Q: Can I pay cash instead of digital payment?
+A: Cash payment is allowed only on rides that show cash as payment option.
+   Drivers cannot demand cash on digital-only rides.
+   If driver demanded cash against your booking, report as policy violation.
+
+Q: I used a promo code but discount was not applied. What do I do?
+A: If promo code was not applied:
+   - Check if promo code was valid and not expired.
+   - Check if ride category matched promo conditions.
+   - If valid promo not applied due to technical error, contact support for credit.
+
+Q: Driver charged extra toll fee not shown in app. Is this valid?
+A: Toll charges are sometimes not shown upfront if route changes occur.
+   Valid toll charges are acceptable.
+   However if toll amount seems inflated or fabricated, report as overcharging.
+
+Q: Can driver charge for waiting time?
+A: Yes, waiting time charges apply if:
+   - Passenger requested stop during trip.
+   - Passenger was late to pickup by more than 3 minutes.
+   Waiting time at pickup beyond 5 minutes is driver's responsibility — not chargeable.
+
+Q: What payment methods are accepted?
+A: ResolveX accepts:
+   - UPI (GPay, PhonePe, Paytm)
+   - Credit/Debit cards
+   - Net banking
+   - ResolveX wallet
+   - Cash (on eligible rides only)
+
+Q: How long does refund take?
+A: Approved refunds are processed within 5-7 business days.
+   Refund goes to original payment method used for booking.
+   UPI refunds are typically faster (1-3 days).
+
+Q: I was charged cancellation fee but driver cancelled. Is that correct?
+A: No. If driver cancelled the ride, no cancellation fee should be charged to passenger.
+   Report immediately and cancellation fee will be fully refunded.

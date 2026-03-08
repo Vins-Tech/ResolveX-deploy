@@ -1,0 +1,42 @@
+SAFETY POLICY
+=============
+
+ResolveX Ride-Hailing Platform - Safety Policy
+Last Updated: January 2026
+
+## PASSENGER SAFETY FEATURES
+   - Share live trip with trusted contacts via app.
+   - Emergency SOS button available during ride.
+   - 24/7 safety helpline available.
+   - All rides tracked via GPS.
+   - Driver identity verified before every ride.
+
+## URGENT SAFETY SITUATIONS
+The following require IMMEDIATE escalation — no delay:
+   - Driver under influence of alcohol or drugs.
+   - Physical assault or threatening behavior.
+   - Sexual harassment or inappropriate touching.
+   - Driver deviating to unknown/unsafe location.
+   - Passenger forcibly prevented from exiting.
+   - Driver sharing passenger location with third party.
+
+## PASSENGER RIGHTS DURING SAFETY INCIDENT
+   - Passenger can end ride at any point.
+   - Passenger can call emergency services at any time.
+   - Platform will provide full refund for safety-related exits.
+   - Platform will cooperate fully with law enforcement.
+   - Passenger identity protected during investigation.
+
+## WHAT TO DO IN SAFETY EMERGENCY
+   1. Use SOS button in app immediately.
+   2. Contact local emergency services (100/112).
+   3. Exit vehicle at safe, public location.
+   4. Note driver details (name, vehicle number).
+   5. Report to ResolveX support immediately after.
+
+## POST-INCIDENT SUPPORT
+   - Full fare refund issued immediately.
+   - Priority support officer assigned.
+   - Follow-up call within 1 hour.
+   - Counseling support available if needed.
+   - Regular updates on complaint status.

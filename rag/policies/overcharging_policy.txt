@@ -1,0 +1,42 @@
+OVERCHARGING POLICY
+===================
+
+ResolveX Ride-Hailing Platform - Overcharging Policy
+Last Updated: January 2026
+
+## WHAT CONSTITUTES OVERCHARGING
+   - Final fare more than 10% above upfront quoted price.
+   - Surge pricing applied without notification at booking.
+   - Driver took significantly longer route than necessary.
+   - Unauthorized additional charges added to fare.
+   - Fare calculated on incorrect distance or duration.
+   - Driver demanded cash over and above metered fare.
+
+## HOW TO IDENTIFY OVERCHARGING
+Compare these at end of trip:
+   - Quoted fare at booking vs final charged fare.
+   - Estimated distance vs actual distance travelled.
+   - Estimated duration vs actual duration.
+   - Expected route vs actual route taken.
+
+Overcharging indicators:
+   - Actual amount > estimated amount by more than 10%.
+   - Actual distance > estimated distance by more than 20%.
+   - Actual duration > estimated duration by more than 30%.
+
+## PASSENGER ENTITLEMENTS
+   - Full refund of overcharged amount.
+   - Formal complaint registered against driver.
+   - Priority support for resolution within 24 hours.
+
+## VALID FARE INCREASES (NOT overcharging)
+   - Toll charges, parking fees, state taxes.
+   - Passenger requested route change.
+   - Waiting time charges during trip stops requested by passenger.
+   - Surge pricing notified and accepted at booking.
+
+## DISPUTE PROCESS
+   1. Report overcharging via ResolveX support.
+   2. Ride data verified (route, distance, duration, fare).
+   3. If overcharging confirmed → refund processed within 5-7 days.
+   4. Driver warned or penalized based on severity.

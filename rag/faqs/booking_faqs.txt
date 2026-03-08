@@ -1,0 +1,70 @@
+BOOKING FAQs
+============
+
+ResolveX Ride-Hailing Platform - Booking FAQs
+Last Updated: January 2026
+
+Q: I booked a ride but no driver accepted. What happens?
+A: If no driver accepts within 5 minutes:
+   - App will automatically retry with nearby drivers.
+   - If still no driver found, booking is cancelled automatically.
+   - No charge applied for unaccepted bookings.
+   - Try booking again or switch to a different ride category.
+
+Q: Driver accepted my ride but cancelled after some time. What do I do?
+A: Driver cancellation after acceptance is a policy violation if no valid reason given.
+   - No cancellation fee will be charged to you.
+   - Platform will reassign a new driver immediately.
+   - If this happens repeatedly, contact support for ride credit.
+   - Report driver if cancellation reason was invalid (low price, short distance).
+
+Q: Can I schedule a ride in advance?
+A: Yes, ResolveX supports advance booking:
+   - Schedule rides up to 7 days in advance.
+   - Driver assigned 30 minutes before scheduled time.
+   - Free cancellation up to 1 hour before scheduled time.
+   - Cancellation fee applies within 1 hour of scheduled pickup.
+
+Q: Driver is not moving toward my pickup. What should I do?
+A: If driver is not moving toward pickup:
+   - Wait 2-3 minutes, traffic may be the cause.
+   - Try calling driver via app.
+   - If still not moving after 5 minutes, cancel for free.
+   - Report driver for not proceeding to pickup.
+
+Q: Can I change my destination after booking?
+A: Yes, destination can be changed during the ride:
+   - Update destination via app during trip.
+   - Fare will be recalculated based on new destination.
+   - Driver has right to cancel if new destination is unreasonable.
+   - Additional fare for new route is passenger's responsibility.
+
+Q: Driver is asking me to cancel the ride. What should I do?
+A: Never cancel on driver's request. This is a policy violation.
+   - If driver asks you to cancel, refuse and report immediately.
+   - Cancellation fee will NOT apply if driver forced cancellation.
+   - Driver will be penalized for asking passenger to cancel.
+
+Q: I was waiting but driver marked me as no-show. What can I do?
+A: If incorrectly marked as no-show:
+   - Report immediately with timestamp and location proof.
+   - If driver marked no-show without waiting required time, it is a violation.
+   - Any incorrect charges will be refunded after investigation.
+
+Q: Can driver refuse to go to my destination?
+A: No. Driver cannot refuse destination after accepting ride.
+   - Refusing destination after acceptance is a policy violation.
+   - Report immediately if driver refuses or asks you to rebook.
+   - You are entitled to a full refund if ride was not completed.
+
+Q: What if driver asks for cash even though I paid online?
+A: Driver cannot demand cash on digital payment rides.
+   - Refuse cash demand firmly.
+   - Report driver for demanding cash against platform policy.
+   - You are not required to pay anything extra beyond app fare.
+
+Q: My ride was cancelled automatically. Was I charged?
+A: Automatic cancellations due to technical issues are not charged.
+   - If charged for automatic cancellation, report as technical error.
+   - Refund will be processed within 5-7 business days.
+   - Always check payment history after automatic cancellation.

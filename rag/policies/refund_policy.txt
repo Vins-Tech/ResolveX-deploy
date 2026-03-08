@@ -1,0 +1,55 @@
+REFUND POLICY
+=============
+
+ResolveX Ride-Hailing Platform - Refund Policy
+Last Updated: January 2026
+
+## ELIGIBLE REFUND SCENARIOS
+
+1. OVERCHARGING
+   - Passenger charged more than upfront quoted price.
+   - Surge pricing applied without prior notification.
+   - Driver took longer route causing fare increase.
+   - Duplicate charge for same trip.
+   Entitlement: Full difference between quoted and charged amount.
+
+2. RIDE NOT COMPLETED
+   - Driver cancelled mid-trip without valid reason.
+   - Driver failed to reach destination.
+   - Driver asked passenger to deboard before destination.
+   Entitlement: Full fare or proportional refund based on distance covered.
+
+3. DRIVER NO-SHOW
+   - Driver accepted ride but never arrived.
+   - Driver marked trip started without picking up passenger.
+   Entitlement: Full fare refund if charged.
+
+4. SAFETY INCIDENT
+   - Passenger felt unsafe and had to exit vehicle early.
+   - Driver was under influence of alcohol or drugs.
+   - Driver behaved in threatening or abusive manner.
+   Entitlement: Full fare refund + compensation review.
+
+5. TECHNICAL ERRORS
+   - App malfunction caused incorrect fare.
+   - Payment deducted but ride not confirmed.
+   - Double payment for single trip.
+   Entitlement: Full duplicate charge refunded.
+
+## NON-ELIGIBLE SCENARIOS
+   - Passenger cancelled voluntarily.
+   - Passenger was no-show at pickup.
+   - Traffic delays beyond driver's control.
+   - Passenger requested route change causing fare increase.
+   - Surge pricing applied during high demand (notified at booking).
+   - Toll charges, parking fees, or state taxes.
+
+## PARTIAL REFUNDS
+   - Route deviation less than 20% of estimated distance.
+   - Ride partially completed by mutual agreement.
+   - Surge pricing partially unjustified.
+
+## REFUND TIMELINE
+   - Refund requests reviewed within 24-48 hours.
+   - Approved refunds processed within 5-7 business days.
+   - Refund credited to original payment method.
