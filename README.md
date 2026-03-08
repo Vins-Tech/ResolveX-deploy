@@ -3,9 +3,9 @@
 ResolveX is an AI-powered dispute resolution agent built for ride-hailing platforms.
 It handles passenger complaints end-to-end — from intake to action.
 
-🚀 **Live Demo:** `[Streamlit App Link — coming soon]`
+🚀 **Live Demo:** [https://vins-tech-resolvex-dispute-agent.streamlit.app/](https://vins-tech-resolvex-dispute-agent.streamlit.app/)
 
-📂 **Development Version:** `[V1_DRA_PUBLIC repo link — coming soon]`
+📂 **Development Version:** [https://github.com/Vins-Tech/ResolveX-public](https://github.com/Vins-Tech/ResolveX-public)
 
 ---
 
@@ -188,8 +188,8 @@ app_DRA_deploy/
 
 ## 🔗 Related
 
-- 📂 **Development Version (V1):** `[V1_DRA_PUBLIC repo link — coming soon]`
-- 🚀 **Live Demo:** `[Streamlit App Link — coming soon]`
+- 📂 **Development Version (V1):** [https://github.com/Vins-Tech/ResolveX-public](https://github.com/Vins-Tech/ResolveX-public)
+- 🚀 **Live Demo:** `[https://vins-tech-resolvex-dispute-agent.streamlit.app/](https://vins-tech-resolvex-dispute-agent.streamlit.app/)
 
 ---
 
