@@ -62,7 +62,7 @@ def is_valid_groq_key(api_key: str) -> bool:
         from groq import Groq
         client = Groq(api_key=api_key)
         client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model="openai/gpt-oss-120b",
             messages=[{"role": "user", "content": "hi"}],
             max_tokens=1
         )
@@ -388,17 +388,17 @@ pipeline — from complaint intake to action.
 - 📞 How to contact support
 
 **Key Features:**
-- 🤖 Conversational AI agent (LangGraph + Llama 3.3)
+- 🤖 Conversational AI agent (LangGraph + GPT-OSS 120B)
 - 🔍 Ride verification from database
 - 📚 Policy-based complaint analysis (RAG)
-- 🖼️ Proof image analysis (Groq Llama 4)
+- 🖼️ Proof image analysis (Groq Qwen Vision)
 - ⚠️ Automated driver warning system
 - 📞 Smart call scheduling
 - 📧 Email notifications with PDF reports
 
 **Tech Stack:**
 - LangChain + LangGraph
-- Groq (Llama 3.3 70B)
+- Groq (openai/gpt-oss-120b)
 - ChromaDB (RAG)
 - SQLite
 - Streamlit

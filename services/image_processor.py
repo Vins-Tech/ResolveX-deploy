@@ -9,7 +9,7 @@ from langchain_groq import ChatGroq
 from langchain_core.messages import HumanMessage
 
 vision_llm = ChatGroq(
-    model="meta-llama/llama-4-scout-17b-16e-instruct",
+    model="qwen/qwen3.8-27b",
     api_key=os.getenv("GROQ_API_KEY")
 )
 
@@ -29,7 +29,7 @@ def encode_image(image_path: str) -> tuple[str, str]:
 
 
 def analyze_image(image_path: str) -> str:
-    """Send image to Groq Llama 4 and get complaint-relevant analysis."""
+    """Send image to Groq Qwen vision model and get complaint-relevant analysis."""
     encoded, mime_type = encode_image(image_path)
 
     message = HumanMessage(content=[
